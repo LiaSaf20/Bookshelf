@@ -1,0 +1,184 @@
+:root {
+  --primary: #4f46e5;
+  --bg: #f5f1f4;
+  --card-bg: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --success: #03fb73;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+}
+
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header h1 {
+  color: var(--primary);
+  margin: 0;
+  font-size: 2rem;
+}
+.logo-icon {
+  font-size: 2rem;
+}
+
+main {
+  width: 100%;
+  max-width: 500px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin-top: 0;
+  color: var(--text-primary);
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+.input_group {
+  margin-bottom: 15px;
+}
+.input_group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+.input_group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+.input_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+#bookFormSubmit {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.search_flex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.search_flex input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+#searchSubmit {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TAMPILAN BUKU PER ITEM */
+.book_item {
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.book_item:last-child {
+  border-bottom: none;
+}
+.book_item h3 {
+  margin: 0 0 4px 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+.book_item p {
+  margin: 2px 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* 3 TOMBOL BERATURAN KE SAMPING */
+.action_group {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.action_group button {
+  flex: 1; /* Ukuran kotak sama rata */
+  padding: 10px 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.1s;
+}
+
+.action_group button:active {
+  transform: scale(0.95);
+}
+
+.btn-status {
+  background-color: var(--success);
+}
+.btn-delete {
+  background-color: var(--danger);
+}
+.btn-edit {
+  background-color: var(--warning);
+  color: #fff;
+}
+
+.shelf-title {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}

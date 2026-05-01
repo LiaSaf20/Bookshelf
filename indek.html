@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookshelf App Premium</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <span class="logo">📚 My Bookshelf</span>
+      </div>
+    </header>
+    
+    <main>
+      <section class="card shadow">
+        <h2>Tambah / Edit Buku</h2>
+        <form id="bookForm" data-testid="bookForm">
+          <input type="hidden" id="bookIdIsEditing">
+          
+          <div class="input_group">
+            <label>Judul Buku</label>
+            <input type="text" id="bookFormTitle" data-testid="bookFormTitle" required>
+          </div>
+          <div class="input_group">
+            <label>Penulis</label>
+            <input type="text" id="bookFormAuthor" data-testid="bookFormAuthor" required />
+          </div>  
+          <div class="input_group">
+            <label>Tahun</label>
+            <input type="number" id="bookFormYear" data-testid="bookFormYear" required />
+          </div>
+          <div class="input_checkbox">
+            <input type="checkbox" id="bookFormIsComplete" data-testid="bookFormIsComplete" />
+            <label>Selesai dibaca</label>
+          </div>
+          <button id="bookFormSubmit" data-testid="bookFormSubmit" type="submit">
+            Masukkan Buku ke rak
+          </button>
+          <span id="rackStatus" style="font-size: 0.8rem; color: #666; display: block; margin-top: 5px;">Belum selesai dibaca</span>
+        </form>
+      </section>
+
+      <section class="card shadow">
+        <h2>Cari Buku</h2>
+        <form id="searchBook" data-testid="searchBook" class="search-layout">
+          <label>Judul</label>
+          <div class="search_flex">
+             <input id="searchBookTitle" data-testid="searchBookTitle" type="text" placeholder="Masukkan judul buku..." />
+             <button id="searchSubmit" data-testid="searchSubmit" type="submit">Cari</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card shadow">
+        <h2 class="shelf-label">⏳ Belum selesai dibaca</h2>
+        <div id="incompleteBookList" data-testid="incompleteBookList"></div>
+      </section>
+
+      <section class="card shadow">
+        <h2 class="shelf-label">✅ Selesai dibaca</h2>
+        <div id="completeBookList" data-testid="completeBookList"></div>
+      </section>
+    </main>
+    
+    <script src="main.js"></script>
+  </body>
+</html>
